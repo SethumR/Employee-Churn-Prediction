@@ -1,0 +1,9 @@
+Dataset: IBM HR Employee Attrition
+Rows: 1470
+Columns: 34
+
+Key Features:
+- Age, Gender, Department, JobLevel, MonthlyIncome
+- OverTime, YearsAtCompany, JobSatisfaction, WorkLifeBalance
+
+Target: Attrition (Yes/No)
